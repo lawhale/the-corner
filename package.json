@@ -1,0 +1,8 @@
+{
+  "name": "the-corner",
+  "private": true,
+  "scripts": {
+    "dev": "python3 -m http.server 8790",
+    "start": "python3 -m http.server 8790"
+  }
+}
